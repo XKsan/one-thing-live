@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261128-NATURE",
-  "category": "NATURE",
-  "title_en": "The Scale of Ant Life",
-  "title_zh": "蚁群的宏大规模",
-  "reveal_en": "Scientists estimate that the total biomass of all ants on Earth is approximately equal to the total biomass of all humans. This staggering ecological balance highlights the pervasive yet often overlooked presence of these tiny insects.",
-  "reveal_zh": "科学家估计，地球上所有蚂蚁的总生物量与人类总生物量大致相等。这个惊人的生态平衡突显了这些小昆虫无处不在的存在。",
-  "meaning_en": "This surprising parity reorients our perspective on Earth's dominant life forms, revealing the immense, unseen influence of the natural world.",
-  "meaning_zh": "这种出人意料的平等重新定义了我们对地球主导生命形式的看法。",
+  "id": "OT-20261130-CULTURE",
+  "category": "CULTURE",
+  "title_en": "Imperial Purple's Secret",
+  "title_zh": "帝王紫的秘密",
+  "reveal_en": "The deep \"Tyrian purple\" dye, reserved for Roman emperors and senators, was extracted from thousands of Murex sea snails. Producing just one gram required approximately 10,000 snails, making it astronomically expensive and a true symbol of power.",
+  "reveal_zh": "罗马帝王和元老院专属的“泰尔紫”染料，需从数千只骨螺中提取。生产一克染料约需1万只海螺，使其价格高昂，是权力的象征。",
+  "meaning_en": "Luxury and status symbols throughout history often conceal surprisingly humble or arduous origins, revealing the true cost of ancient power displays.",
+  "meaning_zh": "历史上奢华和地位的象征，往往隐藏着令人惊讶的平凡或艰辛的来源，揭示了古代权力展示的真实代价。",
   "visual": {
-    "theme": "nature",
-    "color": "#7C8F6E",
-    "motion": "A vast network of tiny, interconnected forms subtly pulsing, representing immense collective life."
+    "theme": "culture",
+    "color": "#700070",
+    "motion": "Slow swirling of deep purple liquid, revealing faint shell textures."
   },
-  "generated_at": "2026-11-28T06:43:17.051913+00:00"
+  "generated_at": "2026-11-30T06:44:12.699889+00:00"
 }
