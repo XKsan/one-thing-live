@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261130-CULTURE",
-  "category": "CULTURE",
-  "title_en": "Imperial Purple's Secret",
-  "title_zh": "帝王紫的秘密",
-  "reveal_en": "The deep \"Tyrian purple\" dye, reserved for Roman emperors and senators, was extracted from thousands of Murex sea snails. Producing just one gram required approximately 10,000 snails, making it astronomically expensive and a true symbol of power.",
-  "reveal_zh": "罗马帝王和元老院专属的“泰尔紫”染料，需从数千只骨螺中提取。生产一克染料约需1万只海螺，使其价格高昂，是权力的象征。",
-  "meaning_en": "Luxury and status symbols throughout history often conceal surprisingly humble or arduous origins, revealing the true cost of ancient power displays.",
-  "meaning_zh": "历史上奢华和地位的象征，往往隐藏着令人惊讶的平凡或艰辛的来源，揭示了古代权力展示的真实代价。",
+  "id": "OT-20261201-NATURE",
+  "category": "NATURE",
+  "title_en": "Why the Ocean is Blue",
+  "title_zh": "海洋为何湛蓝",
+  "reveal_en": "The ocean's blue isn't a reflection of the sky. Water molecules preferentially absorb warmer colors like red and yellow, while scattering colder blue light, making the deep sea appear profoundly azure.",
+  "reveal_zh": "海洋的蓝色并非天空的倒影。水分子优先吸收红黄等暖色光，散射蓝色光，因此深海呈现出深邃的蓝色。",
+  "meaning_en": "This shifts our understanding from passive reflection to water's active optical properties, highlighting its fundamental nature.",
+  "meaning_zh": "这将我们的认知从被动反射转向水的主动光学特性，揭示了其本质。",
   "visual": {
-    "theme": "culture",
-    "color": "#700070",
-    "motion": "Slow swirling of deep purple liquid, revealing faint shell textures."
+    "theme": "nature",
+    "color": "#0056B3",
+    "motion": "Slow, subtle light rays diffusing through deep blue water."
   },
-  "generated_at": "2026-11-30T06:44:12.699889+00:00"
+  "generated_at": "2026-12-01T14:47:34.826987+00:00"
 }
