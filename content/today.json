@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261202-NATURE",
+  "id": "OT-20261204-NATURE",
   "category": "NATURE",
   "title_en": "Trees Talk Underground",
-  "title_zh": "地下森林的秘密对话",
-  "reveal_en": "Trees in a forest are connected by an underground fungal network often called the Wood Wide Web, allowing them to share resources and send chemical warning signals about pests.",
-  "reveal_zh": "森林中的树木通过被称为木质万维网的地下真菌网络相连，这使它们能够共享资源并发出关于害虫的化学预警信号。",
-  "meaning_en": "A forest is not merely a collection of individual trees, but a single, cooperative superorganism.",
-  "meaning_zh": "森林不仅仅是孤立树木的集合，而是一个协同工作的超级有机体。",
+  "title_zh": "地下树木对话网络",
+  "reveal_en": "Forests are linked by an underground web of fungi known as the mycorrhizal network, allowing trees to share nutrients and send distress signals to one another.",
+  "reveal_zh": "森林由被称为菌根网络的地下真菌网连接，使树木能够互相分享养分并发送求救信号。",
+  "meaning_en": "This reveals that a forest functions less as a collection of independent individuals and more as a single, cooperative superorganism.",
+  "meaning_zh": "这表明森林与其说是个体集合，不如说是一个合作的超级生物体。",
   "visual": {
     "theme": "nature",
-    "color": "#2c5e3b",
-    "motion": "slow pulsing network lines beneath mossy ground"
+    "color": "#2d5a27",
+    "motion": "gentle pulsing threads"
   },
-  "generated_at": "2026-12-02T20:31:25.516693+00:00"
+  "generated_at": "2026-12-04T00:06:01.181928+00:00"
 }
