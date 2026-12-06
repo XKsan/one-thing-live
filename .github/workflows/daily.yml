@@ -38,6 +38,6 @@ jobs:
       run: |
         git config user.name github-actions
         git config user.email actions@github.com
-        git add content/today.json
+        git add content/today.json content/history.json
         git commit -m "daily one thing" || exit 0
         git push
