@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261206-NATURE",
-  "category": "NATURE",
-  "title_en": "Trees Talk Underground",
-  "title_zh": "树木的地下对话",
-  "reveal_en": "Forests are linked by an underground fungal network known as the Mycorrhizal network, allowing trees to share nutrients and send distress signals about pests.",
-  "reveal_zh": "森林通过被称为菌根网络的地下真菌网连接在一起，使树木能够共享养分并发送有关害虫的求救信号。",
-  "meaning_en": "Individual trees are actually part of a single, cooperative super-organism.",
-  "meaning_zh": "单个的树木实际上是一个巨大协作超级有机体的一部分。",
+  "id": "OT-20261206-COSMOS",
+  "category": "COSMOS",
+  "title_en": "Time Travel via Starlight",
+  "title_zh": "通过星光进行时间旅行",
+  "reveal_en": "When we look at the Andromeda Galaxy, we are seeing light that left its stars 2.5 million years ago. We never see the universe as it is right now, only as it was.",
+  "reveal_zh": "当我们望向仙女座星系时，看到的是其恒星在250万年前发出的光。我们从未见过当下的宇宙，只能看到过去的倒影。",
+  "meaning_en": "Every act of stargazing is literally an act of looking into the deep past.",
+  "meaning_zh": "每一次仰望星空，本质上都是在凝视深邃的过去。",
   "visual": {
-    "theme": "nature",
-    "color": "#2c5e3b",
-    "motion": "Slow pulsing glow along branching underground threads"
+    "theme": "cosmos",
+    "color": "#1B1B3A",
+    "motion": "Slow, subtle zoom into a distant galaxy field with fading starlight"
   },
-  "generated_at": "2026-12-06T07:14:41.604707+00:00"
+  "generated_at": "2026-12-06T07:23:33.402286+00:00"
 }
