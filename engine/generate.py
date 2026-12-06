@@ -10,6 +10,8 @@ from google.genai import types
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / "content" / "today.json"
+HISTORY = ROOT / "content" / "history.json"
+HISTORY_LIMIT = 30
 
 MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
@@ -297,6 +299,56 @@ def build_final(data):
     }
 
 
+def load_history():
+    items = []
+    if HISTORY.exists():
+        try:
+            stored = json.loads(HISTORY.read_text(encoding="utf-8"))
+            if isinstance(stored, list):
+                items.extend(stored)
+        except (json.JSONDecodeError, OSError):
+            print("Warning: history file unreadable; using current content only.")
+    if OUTPUT.exists():
+        try:
+            current = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            if isinstance(current, dict):
+                items.append(current)
+        except (json.JSONDecodeError, OSError):
+            pass
+    unique = {}
+    for item in items:
+        if isinstance(item, dict) and item.get("title_en"):
+            unique[item.get("id") or item["title_en"]] = item
+    return list(unique.values())[-HISTORY_LIMIT:]
+
+
+def is_duplicate(candidate, history):
+    title = re.sub(r"[^a-z0-9]+", " ", candidate["title_en"].lower()).strip()
+    zh_title = re.sub(r"\\s+", "", candidate["title_zh"])
+    reveal = re.sub(r"[^a-z0-9]+", " ", candidate["reveal_en"].lower())
+    for old in history:
+        old_title = re.sub(r"[^a-z0-9]+", " ", str(old.get("title_en", "")).lower()).strip()
+        old_zh = re.sub(r"\\s+", "", str(old.get("title_zh", "")))
+        old_reveal = re.sub(r"[^a-z0-9]+", " ", str(old.get("reveal_en", "")).lower())
+        if title and title == old_title:
+            return True, old.get("title_en", "")
+        if zh_title and zh_title == old_zh:
+            return True, old.get("title_zh", "")
+        if reveal and old_reveal:
+            a, b = set(reveal.split()), set(old_reveal.split())
+            if len(a) >= 8 and len(b) >= 8 and len(a & b) / len(a | b) >= 0.62:
+                return True, old.get("title_en", "")
+    return False, ""
+
+
+def save_history(history, final):
+    unique = {}
+    for item in history + [final]:
+        unique[item.get("id") or item["title_en"]] = item
+    HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    HISTORY.write_text(json.dumps(list(unique.values())[-HISTORY_LIMIT:], ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+
+
 def main():
     api_key = os.getenv(
         "GEMINI_API_KEY"
@@ -318,40 +370,58 @@ def main():
         http_options=types.HttpOptions(api_version="v1beta"),
     )
 
-    print("\nGenerating ONE THING...")
+    history = load_history()
+    print(f"\\nLoaded {len(history)} previous discoveries.")
 
-    response = client.models.generate_content(
-        model=MODEL,
-        contents=PROMPT,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=SCHEMA,
-            temperature=1.0,
-        ),
-    )
+    final = None
+    for attempt in range(1, 4):
+        history_brief = "\\n".join(
+            f"- {item.get('title_en', '')} | {item.get('title_zh', '')} | {item.get('reveal_en', '')[:180]}"
+            for item in history
+        ) or "- No previous discoveries."
 
-    raw = response.text.strip()
-
-    if not raw:
-        raise RuntimeError(
-            "Gemini returned empty output."
+        prompt = (
+            PROMPT
+            + "\\n\\nSTRICT NON-REPETITION RULE:\\n"
+            + "Do not repeat, paraphrase, or revisit any topic, fact, phenomenon, or central discovery in this history. "
+            + "Choose a clearly different subject, preferably from a different category. "
+            + "A candidate that overlaps with a previous discovery is invalid.\\n"
+            + "Previously published discoveries (newest last):\\n"
+            + history_brief
         )
 
-    print("\nGemini response received.")
+        print(f"\\nGenerating ONE THING (attempt {attempt}/3)...")
+        response = client.models.generate_content(
+            model=MODEL,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                response_mime_type="application/json",
+                response_schema=SCHEMA,
+                temperature=1.0,
+            ),
+        )
 
-    try:
-        data = json.loads(raw)
-    except json.JSONDecodeError as exc:
-        raise RuntimeError(
-            "Gemini returned invalid JSON."
-        ) from exc
+        raw = (response.text or "").strip()
+        if not raw:
+            raise RuntimeError("Gemini returned empty output.")
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError as exc:
+            raise RuntimeError("Gemini returned invalid JSON.") from exc
 
-    validate(data)
+        validate(data)
+        candidate = build_final(data)
+        validate(candidate)
 
-    final = build_final(data)
+        duplicate, previous_title = is_duplicate(candidate, history)
+        if duplicate:
+            print(f"Duplicate rejected: {candidate['title_en']} overlaps with {previous_title}.")
+            continue
+        final = candidate
+        break
 
-    # Validate the final normalized object too.
-    validate(final)
+    if final is None:
+        raise RuntimeError("Could not generate a sufficiently new topic after 3 attempts. Existing content was preserved.")
 
     OUTPUT.parent.mkdir(
         parents=True,
@@ -372,6 +442,7 @@ def main():
     )
 
     temp.replace(OUTPUT)
+    save_history(history, final)
 
     print("\n" + "=" * 70)
     print("GENERATION SUCCESS")
