@@ -324,11 +324,11 @@ def load_history():
 
 def is_duplicate(candidate, history):
     title = re.sub(r"[^a-z0-9]+", " ", candidate["title_en"].lower()).strip()
-    zh_title = re.sub(r"\\s+", "", candidate["title_zh"])
+    zh_title = re.sub(r"\s+", "", candidate["title_zh"])
     reveal = re.sub(r"[^a-z0-9]+", " ", candidate["reveal_en"].lower())
     for old in history:
         old_title = re.sub(r"[^a-z0-9]+", " ", str(old.get("title_en", "")).lower()).strip()
-        old_zh = re.sub(r"\\s+", "", str(old.get("title_zh", "")))
+        old_zh = re.sub(r"\s+", "", str(old.get("title_zh", "")))
         old_reveal = re.sub(r"[^a-z0-9]+", " ", str(old.get("reveal_en", "")).lower())
         if title and title == old_title:
             return True, old.get("title_en", "")
