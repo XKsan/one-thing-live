@@ -3,14 +3,14 @@
   "category": "NATURE",
   "title_en": "Trees Talk Underground",
   "title_zh": "树木的地下对话",
-  "reveal_en": "Forests are linked by an underground fungal network known as the Mycorrhizal network, allowing trees to share nutrients and send distress signals about pests to neighbors.",
-  "reveal_zh": "森林通过被称为菌根网络的地下真菌网连接在一起，使树木能够共享养分并向邻近树木发送害虫求救信号。",
-  "meaning_en": "This reveals that a forest is not a collection of isolated individuals, but a single, cooperative superorganism.",
-  "meaning_zh": "这表明森林并非孤立个体的集合，而是一个协同合作的超级生物体。",
+  "reveal_en": "Forests are linked by an underground fungal network known as the Mycorrhizal network, allowing trees to share nutrients and send distress signals about pests.",
+  "reveal_zh": "森林通过被称为菌根网络的地下真菌网连接在一起，使树木能够共享养分并发送有关害虫的求救信号。",
+  "meaning_en": "Individual trees are actually part of a single, cooperative super-organism.",
+  "meaning_zh": "单个的树木实际上是一个巨大协作超级有机体的一部分。",
   "visual": {
     "theme": "nature",
-    "color": "#2E5A44",
-    "motion": "Slow pulsing subterranean threads glowing softly beneath tree roots."
+    "color": "#2c5e3b",
+    "motion": "Slow pulsing glow along branching underground threads"
   },
-  "generated_at": "2026-12-06T06:15:34.563095+00:00"
+  "generated_at": "2026-12-06T07:14:41.604707+00:00"
 }
