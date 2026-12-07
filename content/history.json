@@ -1,45 +1,5 @@
 [
   {
-    "id": "OT-20261201-NATURE",
-    "title_en": "Why the Ocean is Blue",
-    "title_zh": "海洋为何湛蓝",
-    "reveal_en": "The ocean appears blue because water absorbs longer red wavelengths more strongly than blue light."
-  },
-  {
-    "id": "OT-20261202-NATURE",
-    "title_en": "Trees Talk Underground",
-    "title_zh": "地下树木对话网络",
-    "reveal_en": "Forests are linked by an underground fungal network known as the mycorrhizal network, allowing trees to share nutrients and send distress signals."
-  },
-  {
-    "id": "OT-20261204-NATURE",
-    "title_en": "Trees Talk Underground",
-    "title_zh": "地下树木对话网络",
-    "reveal_en": "Forests are linked by an underground fungal network known as the mycorrhizal network, allowing trees to share nutrients and send distress signals."
-  },
-  {
-    "id": "OT-20261205-NATURE",
-    "title_en": "Trees Talk Underground",
-    "title_zh": "树木的地下对话",
-    "reveal_en": "Forests are linked by an underground fungal network known as the mycorrhizal network, allowing trees to share nutrients and send distress signals."
-  },
-  {
-    "id": "OT-20261206-NATURE",
-    "category": "NATURE",
-    "title_en": "Trees Talk Underground",
-    "title_zh": "树木的地下对话",
-    "reveal_en": "Forests are linked by an underground fungal network known as the Mycorrhizal network, allowing trees to share nutrients and send distress signals about pests.",
-    "reveal_zh": "森林通过被称为菌根网络的地下真菌网连接在一起，使树木能够共享养分并发送有关害虫的求救信号。",
-    "meaning_en": "Individual trees are actually part of a single, cooperative super-organism.",
-    "meaning_zh": "单个的树木实际上是一个巨大协作超级有机体的一部分。",
-    "visual": {
-      "theme": "nature",
-      "color": "#2c5e3b",
-      "motion": "Slow pulsing glow along branching underground threads"
-    },
-    "generated_at": "2026-12-06T07:14:41.604707+00:00"
-  },
-  {
     "id": "OT-20261206-COSMOS",
     "category": "COSMOS",
     "title_en": "Time Travel via Starlight",
@@ -54,5 +14,21 @@
       "motion": "Slow, subtle zoom into a distant galaxy field with fading starlight"
     },
     "generated_at": "2026-12-06T07:23:33.402286+00:00"
+  },
+  {
+    "id": "OT-20261207-NATURE",
+    "category": "NATURE",
+    "title_en": "Trees Talk Underground",
+    "title_zh": "树木的地下对话",
+    "reveal_en": "Trees in a forest are connected by an underground web of fungi known as the mycorrhizal network, allowing them to share nutrients and send distress signals to one another.",
+    "reveal_zh": "森林里的树木通过被称为菌根网络的地下真菌网连接在一起，这使它们能够共享养分并向彼此发送求救信号。",
+    "meaning_en": "A forest is not a collection of independent individuals, but a single, highly integrated superorganism.",
+    "meaning_zh": "森林不是独立个体的集合，而是一个高度整合的单一超级生物。",
+    "visual": {
+      "theme": "nature",
+      "color": "#2c5e3b",
+      "motion": "Slow, pulsing light traveling along branching underground threads."
+    },
+    "generated_at": "2026-12-07T06:44:07.156737+00:00"
   }
 ]\n

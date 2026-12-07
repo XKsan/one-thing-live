@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261206-COSMOS",
-  "category": "COSMOS",
-  "title_en": "Time Travel via Starlight",
-  "title_zh": "通过星光进行时间旅行",
-  "reveal_en": "When we look at the Andromeda Galaxy, we are seeing light that left its stars 2.5 million years ago. We never see the universe as it is right now, only as it was.",
-  "reveal_zh": "当我们望向仙女座星系时，看到的是其恒星在250万年前发出的光。我们从未见过当下的宇宙，只能看到过去的倒影。",
-  "meaning_en": "Every act of stargazing is literally an act of looking into the deep past.",
-  "meaning_zh": "每一次仰望星空，本质上都是在凝视深邃的过去。",
+  "id": "OT-20261207-NATURE",
+  "category": "NATURE",
+  "title_en": "Trees Talk Underground",
+  "title_zh": "树木的地下对话",
+  "reveal_en": "Trees in a forest are connected by an underground web of fungi known as the mycorrhizal network, allowing them to share nutrients and send distress signals to one another.",
+  "reveal_zh": "森林里的树木通过被称为菌根网络的地下真菌网连接在一起，这使它们能够共享养分并向彼此发送求救信号。",
+  "meaning_en": "A forest is not a collection of independent individuals, but a single, highly integrated superorganism.",
+  "meaning_zh": "森林不是独立个体的集合，而是一个高度整合的单一超级生物。",
   "visual": {
-    "theme": "cosmos",
-    "color": "#1B1B3A",
-    "motion": "Slow, subtle zoom into a distant galaxy field with fading starlight"
+    "theme": "nature",
+    "color": "#2c5e3b",
+    "motion": "Slow, pulsing light traveling along branching underground threads."
   },
-  "generated_at": "2026-12-06T07:23:33.402286+00:00"
+  "generated_at": "2026-12-07T06:44:07.156737+00:00"
 }
