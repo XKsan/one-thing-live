@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261206-COSMOS",
-    "category": "COSMOS",
-    "title_en": "Time Travel via Starlight",
-    "title_zh": "通过星光进行时间旅行",
-    "reveal_en": "When we look at the Andromeda Galaxy, we are seeing light that left its stars 2.5 million years ago. We never see the universe as it is right now, only as it was.",
-    "reveal_zh": "当我们望向仙女座星系时，看到的是其恒星在250万年前发出的光。我们从未见过当下的宇宙，只能看到过去的倒影。",
-    "meaning_en": "Every act of stargazing is literally an act of looking into the deep past.",
-    "meaning_zh": "每一次仰望星空，本质上都是在凝视深邃的过去。",
-    "visual": {
-      "theme": "cosmos",
-      "color": "#1B1B3A",
-      "motion": "Slow, subtle zoom into a distant galaxy field with fading starlight"
-    },
-    "generated_at": "2026-12-06T07:23:33.402286+00:00"
-  },
-  {
     "id": "OT-20261207-NATURE",
     "category": "NATURE",
     "title_en": "Trees Talk Underground",
@@ -30,5 +14,21 @@
       "motion": "Slow, pulsing light traveling along branching underground threads."
     },
     "generated_at": "2026-12-07T06:44:07.156737+00:00"
+  },
+  {
+    "id": "OT-20261207-COSMOS",
+    "category": "COSMOS",
+    "title_en": "Time Travel by Looking Up",
+    "title_zh": "仰望星空即是时间旅行",
+    "reveal_en": "Because light takes time to travel across space, we never see the stars as they are right now. When we gaze at distant galaxies, we are literally looking billions of years into the past.",
+    "reveal_zh": "由于光需要时间在太空中传播，我们永远无法看到恒星当下的模样。当我们凝望遥远的星系时，实际上是在看数十亿年前的过去。",
+    "meaning_en": "Stargazing is not merely an act of observation, but a literal window into the ancient history of our universe.",
+    "meaning_zh": "观星不仅是一种观察行为，更是通往宇宙远古历史的真实窗口。",
+    "visual": {
+      "theme": "cosmos",
+      "color": "#121826",
+      "motion": "Slow, subtle twinkling of distant stars against a deep void."
+    },
+    "generated_at": "2026-12-07T12:05:31.591651+00:00"
   }
 ]\n
