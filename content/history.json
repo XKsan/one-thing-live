@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261207-NATURE",
-    "category": "NATURE",
-    "title_en": "Trees Talk Underground",
-    "title_zh": "树木的地下对话",
-    "reveal_en": "Trees in a forest are connected by an underground web of fungi known as the mycorrhizal network, allowing them to share nutrients and send distress signals to one another.",
-    "reveal_zh": "森林里的树木通过被称为菌根网络的地下真菌网连接在一起，这使它们能够共享养分并向彼此发送求救信号。",
-    "meaning_en": "A forest is not a collection of independent individuals, but a single, highly integrated superorganism.",
-    "meaning_zh": "森林不是独立个体的集合，而是一个高度整合的单一超级生物。",
-    "visual": {
-      "theme": "nature",
-      "color": "#2c5e3b",
-      "motion": "Slow, pulsing light traveling along branching underground threads."
-    },
-    "generated_at": "2026-12-07T06:44:07.156737+00:00"
-  },
-  {
     "id": "OT-20261207-COSMOS",
     "category": "COSMOS",
     "title_en": "Time Travel by Looking Up",
@@ -30,5 +14,21 @@
       "motion": "Slow, subtle twinkling of distant stars against a deep void."
     },
     "generated_at": "2026-12-07T12:05:31.591651+00:00"
+  },
+  {
+    "id": "OT-20261208-NATURE",
+    "category": "NATURE",
+    "title_en": "Trees Talk Underground",
+    "title_zh": "树木的地下对话",
+    "reveal_en": "Trees in a forest are not isolated individuals. They communicate and share nutrients through an extensive underground network of fungi known as the mycorrhizal network.",
+    "reveal_zh": "森林中的树木并非孤立存在。它们通过被称为菌根网络的庞大地下真菌系统进行交流并共享养分。",
+    "meaning_en": "This transforms our view of forests from competitive battlegrounds into cooperative, interdependent super-organisms.",
+    "meaning_zh": "这彻底改变了我们将森林视为竞争战场的看法，展现出一个互助依存的超级有机体。",
+    "visual": {
+      "theme": "nature",
+      "color": "#2c5e3b",
+      "motion": "Slow pulsing subterranean threads"
+    },
+    "generated_at": "2026-12-08T01:28:46.071269+00:00"
   }
 ]\n
