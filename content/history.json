@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261207-COSMOS",
-    "category": "COSMOS",
-    "title_en": "Time Travel by Looking Up",
-    "title_zh": "仰望星空即是时间旅行",
-    "reveal_en": "Because light takes time to travel across space, we never see the stars as they are right now. When we gaze at distant galaxies, we are literally looking billions of years into the past.",
-    "reveal_zh": "由于光需要时间在太空中传播，我们永远无法看到恒星当下的模样。当我们凝望遥远的星系时，实际上是在看数十亿年前的过去。",
-    "meaning_en": "Stargazing is not merely an act of observation, but a literal window into the ancient history of our universe.",
-    "meaning_zh": "观星不仅是一种观察行为，更是通往宇宙远古历史的真实窗口。",
-    "visual": {
-      "theme": "cosmos",
-      "color": "#121826",
-      "motion": "Slow, subtle twinkling of distant stars against a deep void."
-    },
-    "generated_at": "2026-12-07T12:05:31.591651+00:00"
-  },
-  {
     "id": "OT-20261208-NATURE",
     "category": "NATURE",
     "title_en": "Trees Talk Underground",
@@ -30,5 +14,21 @@
       "motion": "Slow pulsing subterranean threads"
     },
     "generated_at": "2026-12-08T01:28:46.071269+00:00"
+  },
+  {
+    "id": "OT-20261208-COSMOS",
+    "category": "COSMOS",
+    "title_en": "Time Travel by Altitude",
+    "title_zh": "高度带来的时间旅行",
+    "reveal_en": "Your head is actually aging slightly faster than your feet. According to general relativity, gravity makes time pass more slowly closer to the Earth's center.",
+    "reveal_zh": "你的头部其实比双脚老得更快一点。根据广义相对论，离地球中心越近，引力使时间过得越慢。",
+    "meaning_en": "Even physical height places us in slightly different streams of time.",
+    "meaning_zh": "甚至连物理高度也将我们置于略微不同的时间流中。",
+    "visual": {
+      "theme": "cosmos",
+      "color": "#1a1f2c",
+      "motion": "subtle vertical drift"
+    },
+    "generated_at": "2026-12-08T01:30:57.200548+00:00"
   }
 ]\n

@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261208-NATURE",
-  "category": "NATURE",
-  "title_en": "Trees Talk Underground",
-  "title_zh": "树木的地下对话",
-  "reveal_en": "Trees in a forest are not isolated individuals. They communicate and share nutrients through an extensive underground network of fungi known as the mycorrhizal network.",
-  "reveal_zh": "森林中的树木并非孤立存在。它们通过被称为菌根网络的庞大地下真菌系统进行交流并共享养分。",
-  "meaning_en": "This transforms our view of forests from competitive battlegrounds into cooperative, interdependent super-organisms.",
-  "meaning_zh": "这彻底改变了我们将森林视为竞争战场的看法，展现出一个互助依存的超级有机体。",
+  "id": "OT-20261208-COSMOS",
+  "category": "COSMOS",
+  "title_en": "Time Travel by Altitude",
+  "title_zh": "高度带来的时间旅行",
+  "reveal_en": "Your head is actually aging slightly faster than your feet. According to general relativity, gravity makes time pass more slowly closer to the Earth's center.",
+  "reveal_zh": "你的头部其实比双脚老得更快一点。根据广义相对论，离地球中心越近，引力使时间过得越慢。",
+  "meaning_en": "Even physical height places us in slightly different streams of time.",
+  "meaning_zh": "甚至连物理高度也将我们置于略微不同的时间流中。",
   "visual": {
-    "theme": "nature",
-    "color": "#2c5e3b",
-    "motion": "Slow pulsing subterranean threads"
+    "theme": "cosmos",
+    "color": "#1a1f2c",
+    "motion": "subtle vertical drift"
   },
-  "generated_at": "2026-12-08T01:28:46.071269+00:00"
+  "generated_at": "2026-12-08T01:30:57.200548+00:00"
 }
