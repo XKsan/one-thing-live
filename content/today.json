@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261208-NATURE",
-  "category": "NATURE",
-  "title_en": "Trees Talk Underground",
-  "title_zh": "树木的地下对话",
-  "reveal_en": "Forests are linked by vast underground fungal networks that allow trees to share nutrients and send chemical warning signals about insect attacks to neighboring trees.",
-  "reveal_zh": "森林通过广阔的地下真菌网络相连，使树木能够共享养分，并向邻近树木发送关于害虫袭击的化学警告信号。",
-  "meaning_en": "An individual tree is never truly alone, existing instead as part of a cooperative, interconnected forest superorganism.",
-  "meaning_zh": "单棵树木从不孤立存在，而是作为一个互联互通的森林超级有机体的一部分。",
+  "id": "OT-20261209-COSMOS",
+  "category": "COSMOS",
+  "title_en": "The Echo of Big Bang",
+  "title_zh": "宇宙大爆炸的回声",
+  "reveal_en": "About one percent of the static noise you see on an untuned analog television is actually ancient radiation left over from the birth of the universe.",
+  "reveal_zh": "老旧电视机无台时屏幕上闪烁的雪花噪点，约有百分之一来自宇宙诞生之初遗留的古老辐射。",
+  "meaning_en": "An ordinary household appliance lets us witness the oldest light in existence.",
+  "meaning_zh": "一台普通的家电，让我们得以窥见宇宙中最古老的光芒。",
   "visual": {
-    "theme": "nature",
-    "color": "#2c5e3b",
-    "motion": "subtle pulsing light spreading through root-like threads"
+    "theme": "cosmos",
+    "color": "#111827",
+    "motion": "subtle grain static pulsing slowly"
   },
-  "generated_at": "2026-12-08T01:37:34.169689+00:00"
+  "generated_at": "2026-12-09T10:06:19.766640+00:00"
 }
