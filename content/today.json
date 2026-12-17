@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261216-COSMOS",
-  "category": "COSMOS",
-  "title_en": "Time Travel by Altitude",
-  "title_zh": "高度带来的时间旅行",
-  "reveal_en": "Because of general relativity, time moves slightly faster for your head than for your feet. The minuscule difference means your head is perpetually living a fraction of a nanosecond ahead.",
-  "reveal_zh": "由于广义相对论，你的头部时间流逝得比脚部稍微快一点。这种微小的差异意味着你的头部永远比脚部超前几纳秒。",
-  "meaning_en": "Your own body is not experiencing time at a single, uniform speed.",
-  "meaning_zh": "你自己的身体并没有在以单一、匀速的速度经历时间。",
+  "id": "OT-20261217-NATURE",
+  "category": "NATURE",
+  "title_en": "Trees Talk Underground",
+  "title_zh": "地下的森林对话",
+  "reveal_en": "Trees in a forest are connected by an underground web of fungi known as the mycorrhizal network. Through this hidden system, they share nutrients, water, and even warning signals about impending insect attacks.",
+  "reveal_zh": "森林中的树木通过被称为菌根网络的地下真菌网连接在一起。通过这个隐藏的系统，它们共享养分、水分，甚至是关于即将到来的昆虫袭击的警告信号。",
+  "meaning_en": "A forest is not merely a collection of isolated individuals, but a single, cooperative superorganism.",
+  "meaning_zh": "森林不仅仅是孤立个体的集合，而是一个协同工作的超级有机体。",
   "visual": {
-    "theme": "cosmos",
-    "color": "#1a237e",
-    "motion": "vertical gradient shift"
+    "theme": "nature",
+    "color": "#2c5e3b",
+    "motion": "subtle pulsing subterranean threads"
   },
-  "generated_at": "2026-12-16T11:14:17.660228+00:00"
+  "generated_at": "2026-12-17T04:56:34.329817+00:00"
 }
