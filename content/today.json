@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261217-NATURE",
-  "category": "NATURE",
-  "title_en": "Trees Talk Underground",
-  "title_zh": "地下的森林对话",
-  "reveal_en": "Trees in a forest are connected by an underground web of fungi known as the mycorrhizal network. Through this hidden system, they share nutrients, water, and even warning signals about impending insect attacks.",
-  "reveal_zh": "森林中的树木通过被称为菌根网络的地下真菌网连接在一起。通过这个隐藏的系统，它们共享养分、水分，甚至是关于即将到来的昆虫袭击的警告信号。",
-  "meaning_en": "A forest is not merely a collection of isolated individuals, but a single, cooperative superorganism.",
-  "meaning_zh": "森林不仅仅是孤立个体的集合，而是一个协同工作的超级有机体。",
+  "id": "OT-20261219-COSMOS",
+  "category": "COSMOS",
+  "title_en": "The Echo of Big Bang",
+  "title_zh": "大爆炸的宇宙回声",
+  "reveal_en": "When an old analog television is tuned between channels, about one percent of the static on the screen is actually stray radiation left over from the birth of the universe.",
+  "reveal_zh": "当老式模拟电视调到无信号的频道时，屏幕上大约百分之一的雪花噪点，其实是宇宙诞生之初残留至今的辐射。",
+  "meaning_en": "Ancient cosmic history is quietly present in our everyday domestic appliances.",
+  "meaning_zh": "古老的宇宙历史静静地存在于我们的日常家电之中。",
   "visual": {
-    "theme": "nature",
-    "color": "#2c5e3b",
-    "motion": "subtle pulsing subterranean threads"
+    "theme": "cosmos",
+    "color": "#1C1C28",
+    "motion": "Subtle static noise flickering across a deep dark background"
   },
-  "generated_at": "2026-12-17T04:56:34.329817+00:00"
+  "generated_at": "2026-12-19T04:13:59.067546+00:00"
 }
