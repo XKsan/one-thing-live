@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261217-NATURE",
-    "category": "NATURE",
-    "title_en": "Trees Talk Underground",
-    "title_zh": "地下的森林对话",
-    "reveal_en": "Trees in a forest are connected by an underground web of fungi known as the mycorrhizal network. Through this hidden system, they share nutrients, water, and even warning signals about impending insect attacks.",
-    "reveal_zh": "森林中的树木通过被称为菌根网络的地下真菌网连接在一起。通过这个隐藏的系统，它们共享养分、水分，甚至是关于即将到来的昆虫袭击的警告信号。",
-    "meaning_en": "A forest is not merely a collection of isolated individuals, but a single, cooperative superorganism.",
-    "meaning_zh": "森林不仅仅是孤立个体的集合，而是一个协同工作的超级有机体。",
-    "visual": {
-      "theme": "nature",
-      "color": "#2c5e3b",
-      "motion": "subtle pulsing subterranean threads"
-    },
-    "generated_at": "2026-12-17T04:56:34.329817+00:00"
-  },
-  {
     "id": "OT-20261219-COSMOS",
     "category": "COSMOS",
     "title_en": "The Echo of Big Bang",
@@ -30,5 +14,21 @@
       "motion": "Subtle static noise flickering across a deep dark background"
     },
     "generated_at": "2026-12-19T04:13:59.067546+00:00"
+  },
+  {
+    "id": "OT-20261220-NATURE",
+    "category": "NATURE",
+    "title_en": "Trees Talk Through Underground Networks",
+    "title_zh": "树木通过地下网络对话",
+    "reveal_en": "Forests are laced with underground fungal networks that allow trees to share nutrients and send distress signals about insect attacks to neighboring plants.",
+    "reveal_zh": "森林中交织着地下的真菌网络，使树木能够共享养分，并向邻近植物发送关于虫害的求救信号。",
+    "meaning_en": "This reveals that a forest is not merely a collection of individual trees, but a single, highly integrated superorganism.",
+    "meaning_zh": "这表明森林不仅仅是独立树木的集合，而是一个高度整合的超级有机体。",
+    "visual": {
+      "theme": "nature",
+      "color": "#2c5e3b",
+      "motion": "Slow pulsing glow along branching subterranean lines"
+    },
+    "generated_at": "2026-12-20T03:57:21.290797+00:00"
   }
 ]\n
