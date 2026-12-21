@@ -1,16 +1,16 @@
 {
-  "id": "OT-20261220-NATURE",
-  "category": "NATURE",
-  "title_en": "Trees Talk Through Underground Networks",
-  "title_zh": "树木通过地下网络对话",
-  "reveal_en": "Forests are laced with underground fungal networks that allow trees to share nutrients and send distress signals about insect attacks to neighboring plants.",
-  "reveal_zh": "森林中交织着地下的真菌网络，使树木能够共享养分，并向邻近植物发送关于虫害的求救信号。",
-  "meaning_en": "This reveals that a forest is not merely a collection of individual trees, but a single, highly integrated superorganism.",
-  "meaning_zh": "这表明森林不仅仅是独立树木的集合，而是一个高度整合的超级有机体。",
+  "id": "OT-20261221-COSMOS",
+  "category": "COSMOS",
+  "title_en": "Time Travel by Gravity",
+  "title_zh": "引力制造的时空旅行",
+  "reveal_en": "Your feet age slightly slower than your head. Because Earth's gravity is stronger closer to the center, time passes fractionally slower for your feet than for your face.",
+  "reveal_zh": "你的脚比头部老得慢一些。因为地球引力在靠近地心处更强，时间的流逝在你的脚边比在脸上稍微慢一点。",
+  "meaning_en": "Gravity is not just a force pulling us down; it is an invisible sculptor of time itself.",
+  "meaning_zh": "引力不仅是将我们向下拉扯的力量，它也是时间本身的无形雕刻师。",
   "visual": {
-    "theme": "nature",
-    "color": "#2c5e3b",
-    "motion": "Slow pulsing glow along branching subterranean lines"
+    "theme": "cosmos",
+    "color": "#1a1f38",
+    "motion": "Subtle gravitational distortion rippling outward."
   },
-  "generated_at": "2026-12-20T03:57:21.290797+00:00"
+  "generated_at": "2026-12-21T04:25:57.758391+00:00"
 }

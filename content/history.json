@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261219-COSMOS",
-    "category": "COSMOS",
-    "title_en": "The Echo of Big Bang",
-    "title_zh": "大爆炸的宇宙回声",
-    "reveal_en": "When an old analog television is tuned between channels, about one percent of the static on the screen is actually stray radiation left over from the birth of the universe.",
-    "reveal_zh": "当老式模拟电视调到无信号的频道时，屏幕上大约百分之一的雪花噪点，其实是宇宙诞生之初残留至今的辐射。",
-    "meaning_en": "Ancient cosmic history is quietly present in our everyday domestic appliances.",
-    "meaning_zh": "古老的宇宙历史静静地存在于我们的日常家电之中。",
-    "visual": {
-      "theme": "cosmos",
-      "color": "#1C1C28",
-      "motion": "Subtle static noise flickering across a deep dark background"
-    },
-    "generated_at": "2026-12-19T04:13:59.067546+00:00"
-  },
-  {
     "id": "OT-20261220-NATURE",
     "category": "NATURE",
     "title_en": "Trees Talk Through Underground Networks",
@@ -30,5 +14,21 @@
       "motion": "Slow pulsing glow along branching subterranean lines"
     },
     "generated_at": "2026-12-20T03:57:21.290797+00:00"
+  },
+  {
+    "id": "OT-20261221-COSMOS",
+    "category": "COSMOS",
+    "title_en": "Time Travel by Gravity",
+    "title_zh": "引力制造的时空旅行",
+    "reveal_en": "Your feet age slightly slower than your head. Because Earth's gravity is stronger closer to the center, time passes fractionally slower for your feet than for your face.",
+    "reveal_zh": "你的脚比头部老得慢一些。因为地球引力在靠近地心处更强，时间的流逝在你的脚边比在脸上稍微慢一点。",
+    "meaning_en": "Gravity is not just a force pulling us down; it is an invisible sculptor of time itself.",
+    "meaning_zh": "引力不仅是将我们向下拉扯的力量，它也是时间本身的无形雕刻师。",
+    "visual": {
+      "theme": "cosmos",
+      "color": "#1a1f38",
+      "motion": "Subtle gravitational distortion rippling outward."
+    },
+    "generated_at": "2026-12-21T04:25:57.758391+00:00"
   }
 ]\n
