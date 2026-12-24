@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261221-COSMOS",
-    "category": "COSMOS",
-    "title_en": "Time Travel by Gravity",
-    "title_zh": "引力制造的时空旅行",
-    "reveal_en": "Your feet age slightly slower than your head. Because Earth's gravity is stronger closer to the center, time passes fractionally slower for your feet than for your face.",
-    "reveal_zh": "你的脚比头部老得慢一些。因为地球引力在靠近地心处更强，时间的流逝在你的脚边比在脸上稍微慢一点。",
-    "meaning_en": "Gravity is not just a force pulling us down; it is an invisible sculptor of time itself.",
-    "meaning_zh": "引力不仅是将我们向下拉扯的力量，它也是时间本身的无形雕刻师。",
-    "visual": {
-      "theme": "cosmos",
-      "color": "#1a1f38",
-      "motion": "Subtle gravitational distortion rippling outward."
-    },
-    "generated_at": "2026-12-21T04:25:57.758391+00:00"
-  },
-  {
     "id": "OT-20261223-NATURE",
     "category": "NATURE",
     "title_en": "Trees Talk Underground",
@@ -30,5 +14,21 @@
       "motion": "subtle pulsing underground web"
     },
     "generated_at": "2026-12-23T05:04:49.854035+00:00"
+  },
+  {
+    "id": "OT-20261224-COSMOS",
+    "category": "COSMOS",
+    "title_en": "The Echo of the Big Bang",
+    "title_zh": "大爆炸的回声",
+    "reveal_en": "Your television's static between channels contains a tiny fraction of the leftover microwave radiation from the birth of the universe.",
+    "reveal_zh": "你家电视在频道之间的沙沙声中，包含了宇宙诞生之初残留微波辐射的一小部分。",
+    "meaning_en": "Ancient history is not just buried underground; it is literally embedded in the background noise of our everyday technology.",
+    "meaning_zh": "远古历史不仅埋藏在地下，它就字面意义而言存在于我们日常技术的背景噪音之中。",
+    "visual": {
+      "theme": "cosmos",
+      "color": "#1A1A2E",
+      "motion": "Subtle static grain shifting slowly across a deep cosmic blue background."
+    },
+    "generated_at": "2026-12-24T05:12:18.749269+00:00"
   }
 ]\n
