@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261226-COSMOS",
-    "category": "COSMOS",
-    "title_en": "Time Travel in Your Backyard",
-    "title_zh": "后院的时光旅行",
-    "reveal_en": "Because gravity slightly warps spacetime, your feet are actually aging fractionally slower than your head.",
-    "reveal_zh": "因为重力轻微扭曲了时空，你的双脚实际上比头部衰老得更慢一些。",
-    "meaning_en": "Even the passage of time is not uniform across a single human body.",
-    "meaning_zh": "即使是时间的流逝，在同一个人的身体上也不是完全均匀的。",
-    "visual": {
-      "theme": "cosmos",
-      "color": "#1C2833",
-      "motion": "Subtle gravitational distortion rippling upward through the frame."
-    },
-    "generated_at": "2026-12-26T04:55:06.144102+00:00"
-  },
-  {
     "id": "OT-20261227-NATURE",
     "category": "NATURE",
     "title_en": "Trees Talk Underground",
@@ -30,5 +14,21 @@
       "motion": "subtle pulsing root threads"
     },
     "generated_at": "2026-12-27T04:42:58.259964+00:00"
+  },
+  {
+    "id": "OT-20261228-COSMOS",
+    "category": "COSMOS",
+    "title_en": "Time Travel on Earth",
+    "title_zh": "地球上的时间旅行",
+    "reveal_en": "Because of general relativity, your head actually ages slightly faster than your feet because it is further from Earth's mass.",
+    "reveal_zh": "由于广义相对论，你的头部其实比双脚老得更快一些，因为它距离地球质量中心更远。",
+    "meaning_en": "Height literally changes your place in time.",
+    "meaning_zh": "身高确实改变了你在时间中的位置。",
+    "visual": {
+      "theme": "cosmos",
+      "color": "#1a1a2e",
+      "motion": "slow vertical drift"
+    },
+    "generated_at": "2026-12-28T05:07:48.131265+00:00"
   }
 ]\n
