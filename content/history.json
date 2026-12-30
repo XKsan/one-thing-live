@@ -1,21 +1,5 @@
 [
   {
-    "id": "OT-20261228-COSMOS",
-    "category": "COSMOS",
-    "title_en": "Time Travel on Earth",
-    "title_zh": "地球上的时间旅行",
-    "reveal_en": "Because of general relativity, your head actually ages slightly faster than your feet because it is further from Earth's mass.",
-    "reveal_zh": "由于广义相对论，你的头部其实比双脚老得更快一些，因为它距离地球质量中心更远。",
-    "meaning_en": "Height literally changes your place in time.",
-    "meaning_zh": "身高确实改变了你在时间中的位置。",
-    "visual": {
-      "theme": "cosmos",
-      "color": "#1a1a2e",
-      "motion": "slow vertical drift"
-    },
-    "generated_at": "2026-12-28T05:07:48.131265+00:00"
-  },
-  {
     "id": "OT-20261229-NATURE",
     "category": "NATURE",
     "title_en": "Trees Talk Underground",
@@ -30,5 +14,21 @@
       "motion": "Slow pulsing veins expanding through dark soil."
     },
     "generated_at": "2026-12-29T06:14:43.826753+00:00"
+  },
+  {
+    "id": "OT-20261230-COSMOS",
+    "category": "COSMOS",
+    "title_en": "Time Travel in Your Backyard",
+    "title_zh": "后院里的时间旅行",
+    "reveal_en": "Because light takes time to travel through space, when you look at the Andromeda Galaxy, you are seeing it as it was 2.5 million years ago.",
+    "reveal_zh": "由于光线穿梭空间需要时间，当你望向仙女座星系时，你看到的是它两百五十万年前的模样。",
+    "meaning_en": "Looking up at the night sky is not looking into the present, but walking through an archaeological museum of light.",
+    "meaning_zh": "仰望夜空并非注视当下，而是在光芒构成的考古博物馆中漫步。",
+    "visual": {
+      "theme": "cosmos",
+      "color": "#1b263b",
+      "motion": "slow drift across starlight"
+    },
+    "generated_at": "2026-12-30T05:20:39.660261+00:00"
   }
 ]\n
